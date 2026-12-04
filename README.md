@@ -43,6 +43,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0392-is-subsequence](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0392-is-subsequence) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1768-merge-strings-alternately) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AryanP1310/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -125,6 +126,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0345-reverse-vowels-of-a-string](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1768-merge-strings-alternately) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AryanP1310/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
