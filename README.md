@@ -26,6 +26,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0066-plus-one](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 ## String
@@ -59,6 +60,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0268-missing-number) |
@@ -125,6 +127,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
+| [0189-rotate-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0392-is-subsequence) |
