@@ -55,6 +55,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0027-remove-element](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0049-group-anagrams/) | Medium |
+| [0055-jump-game](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -146,6 +147,7 @@ My algorithmic problem-solving solutions from LeetCode.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0392-is-subsequence) |
@@ -200,6 +202,7 @@ My algorithmic problem-solving solutions from LeetCode.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0055-jump-game) |
 | [0605-can-place-flowers](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0605-can-place-flowers) |
 ## Newton's Method
 |  |
