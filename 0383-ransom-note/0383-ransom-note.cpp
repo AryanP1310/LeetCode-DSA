@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool canConstruct(string ransomNote, string magazine) {
+    bool canConstruct(const string& ransomNote, const string& magazine) {
         unordered_map<char,int> count;
         for(char c : magazine)
         count[c]++;
