@@ -30,6 +30,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0189-rotate-array](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [3536-maximum-product-of-two-digits](https://github.com/AryanP1310/LeetCode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## String
 |  |
 | ------- |
@@ -92,6 +93,7 @@ My algorithmic problem-solving solutions from LeetCode.
 | [0347-top-k-frequent-elements](https://github.com/AryanP1310/LeetCode-DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0645-set-mismatch](https://github.com/AryanP1310/LeetCode-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AryanP1310/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3536-maximum-product-of-two-digits](https://github.com/AryanP1310/LeetCode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
 |  |
 | ------- |
